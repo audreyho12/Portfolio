@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm Audrey, an engineering student interested in machines where the mechanism, the sensing, and the controller have to be designed together. I like building the whole thing: CAD, fabrication, wiring, firmware, and testing. Looking for Summer 2027 internships.

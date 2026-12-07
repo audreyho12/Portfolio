@@ -11,7 +11,7 @@ Audrey Ho                    : Your Name
 Audrey Ho                     : Your Name
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineer at Cornell."
+description              : "Engineer. I design the mechanisms, build the electronics, and test the hardware myself, from drone sensing systems to soft robotic devices."
 
 # Theme and Style
 theme: jekyll-theme-minimal
