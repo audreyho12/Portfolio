@@ -2,9 +2,10 @@
 layout: project
 title: Thermodynamics Problem
 description: An automobile air-conditioning system is to be redesigned to use R-1234yf instead of R-134a. The redesigned system must provide the same evaporator cooling capacity while operating at the same evaporator temperature. First, a complete R-134a baseline is specified. You will then use the supplied R-1234yf property tables to determine the operating conditions and performance of the replacement system. The purpose is to determine what changes when the refrigerant is changed, even though the required cooling service remains the same technologies
+technologies: Thermodynamics, Refrigeration cycles, Property tables
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/thermo1.pdf
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+imagealt: Calculations
 ---
 
 **R-1234yf state table**
@@ -43,6 +44,6 @@ imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters
 | Compressor inlet volume flow (m³/s) | 0.002830 | 0.00324 | +14.5% |
 | Required compressor displacement ratio, V_d,yf / V_d,134a | 1.00 | 1.145 | +14.5% |
 
-![Calculations page 1](/assets/images/thermo1.pdf)
+![Calculations page 1](/assets/images/thermo1.png)
 
-![Calculations page 2](/assets/images/thermo2.pdf)
+![Calculations page 2](/assets/images/thermo2.png)
