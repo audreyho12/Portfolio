@@ -56,6 +56,6 @@ R-1234yf vapor is denser at the compressor inlet, which offsets part of the mass
 Condenser heat rejection increases by about 2.3% because of the added compressor work, so the condenser needs slightly more capacity. Operating pressures barely change: evaporator pressure rises 0.105 bar, condenser pressure falls 0.166 bar, and the pressure ratio falls from 3.64 to 3.49. The existing pressure therefore remain similar.
 
 
-![Calculations page 1](/assets/images/thermo1.png)
+![Calculations page 1]({{ "/assets/images/thermo1.png" | relative_url }})
 
-![Calculations page 2](/assets/images/thermo2.png)
+![Calculations page 2]({{ "/assets/images/thermo2.png" | relative_url }})
