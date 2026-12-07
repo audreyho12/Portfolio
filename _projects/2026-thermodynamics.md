@@ -8,6 +8,7 @@ imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters
 ---
 
 **R-1234yf state table**
+
 | State | Description | P (bar abs) | T (°C) / Phase | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) | Quality, x |
 |---|---|---|---|---|---|---|---|
 | 1 | Compressor inlet | 3.73 | 5, saturated vapor | 366.52 | 1.5987 | 0.0482 | 1 |
@@ -28,6 +29,7 @@ imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters
 
 
 **Comparison table containing R-134a and R-1234yf performance quantities**
+
 | Quantity | R-134a | R-1234yf | Change |
 |---|---|---|---|
 | Evaporator pressure (bar abs) | 3.626 | 3.73 | +0.105 bar (+2.9%) |
@@ -41,5 +43,6 @@ imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters
 | Compressor inlet volume flow (m³/s) | 0.002830 | 0.00324 | +14.5% |
 | Required compressor displacement ratio, V_d,yf / V_d,134a | 1.00 | 1.145 | +14.5% |
 
-![Calculations](/assets/images/thermo1.pdf)
-![Calculations](/assets/images/thermo2.pdf)
+![Calculations page 1](/assets/images/thermo1.pdf)
+
+![Calculations page 2](/assets/images/thermo2.pdf)
