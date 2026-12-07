@@ -9,9 +9,6 @@ image: /assets/images/gimbal.png
 imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
-
 Challenge: The previous drone testing gimbal we used was unreliable, because it would pitch a significant amount, had a large moment of inertia, and only allowed for one type of drone to be used.
 
 My Role: I independently designed and constructed the entire device.

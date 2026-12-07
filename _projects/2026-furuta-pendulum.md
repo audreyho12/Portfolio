@@ -9,9 +9,6 @@ image: /assets/images/furuta.png
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
-
 Challenge: I wanted to find an approach that would allow drone propellers to spin indefinitely without using a slip ring. This is because slip rings develop inconsistencies over time, which leads to issues in measuring propeller angle. Therefore, I wanted to apply this to a similar system that has a downstream angle measurement, so I decided on a Furuta Pendulum.
 
 My Role: I independently designed and constructed all of the mechanical and electrical aspects of this device, while teaching myself engineering dynamics.
