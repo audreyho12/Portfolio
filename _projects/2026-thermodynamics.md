@@ -24,12 +24,12 @@ An automobile air-conditioning system is to be redesigned to use R-1234yf instea
 
 | Quantity | Equation | Result |
 |---|---|---|
-| Refrigeration effect, qₑ | h₁ − h₄ | 96.67 kJ/kg |
-| Mass flow rate, ṁ | Q̇ₑ / qₑ = 6.50 / 96.67 | 0.067 kg/s |
-| Compressor power, Ẇc | ṁ(h₂ − h₁) | 1.978 kW |
+| Refrigeration effect (qₑ) | h₁ − h₄ | 96.67 kJ/kg |
+| Mass flow rate | Q̇ₑ / qₑ = 6.50 / 96.67 | 0.067 kg/s |
+| Compressor power | ṁ(h₂ − h₁) | 1.978 kW |
 | Cooling COP | Q̇ₑ / Ẇc | 3.29 |
-| Condenser heat rejection, Q̇c | Q̇ₑ + Ẇc | 8.478 kW |
-| Compressor inlet volume flow, V̇₁ | ṁv₁ | 0.00324 m³/s (11.66 m³/h) |
+| Condenser heat rejection | Q̇ₑ + Ẇc | 8.478 kW |
+| Compressor inlet volumetric flow | ṁv₁ | 0.00324 m³/s (11.66 m³/h) |
 
 
 **Comparison table containing R-134a and R-1234yf performance quantities**
