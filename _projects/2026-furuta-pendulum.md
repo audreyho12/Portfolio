@@ -6,7 +6,7 @@ technologies:
   -SolidWorks, MATLAB, UART/SPI, brushless motor control (Moteus), magnetic encoders (MA600), 3-axis magnetometers
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/furuta.png
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+imagealt: CAD and physical impage of pendulum assembly
 ---
 
 Challenge: I wanted to find an approach that would allow drone propellers to spin indefinitely without using a slip ring. This is because slip rings develop inconsistencies over time, which leads to issues in measuring propeller angle. Therefore, I wanted to apply this to a similar system that has a downstream angle measurement, so I decided on a Furuta Pendulum.
