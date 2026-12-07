@@ -9,12 +9,11 @@ image: /assets/images/gimbal.png
 imagealt: image of gimbal with drone in it
 ---
 
-Challenge: The previous drone testing gimbal we used was unreliable, because it would pitch a significant amount, had a large moment of inertia, and only allowed for one type of drone to be used.
+**Challenge:** The previous drone testing gimbal we used was unreliable, because it would pitch a significant amount, had a large moment of inertia, and only allowed for one type of drone to be used.
 
-My Role: I independently designed and constructed the entire device.
+**My Role:** I independently designed and constructed the entire device.
 
-Approach: I designed a gimbal with carbon fiber rings and bearing blocks to get high stiffness at low weight, which reduces inertia and unwanted motion. An adjustable center mount aligns the drone’s center of mass with the rotation axes, so drones with different sizes and mass distributions can be tested. I modeled the full assembly in Fusion 360, including the rings, bearing blocks, center mount, and frame. Before the carbon fiber, I laser cut the rings from acrylic sheets to ensure the correct cutting
-layout. I then used a waterjet to cut the final rings from carbon fiber sheets and used
+**Approach:** I designed a gimbal with carbon fiber rings and bearing blocks to get high stiffness at low weight, which reduces inertia and unwanted motion. An adjustable center mount aligns the drone’s center of mass with the rotation axes, so drones with different sizes and mass distributions can be tested. I modeled the full assembly in Fusion 360, including the rings, bearing blocks, center mount, and frame. Before the carbon fiber, I laser cut the rings from acrylic sheets to ensure the correct cutting layout. I then used a waterjet to cut the final rings from carbon fiber sheets and used
 additive manufacturing for the bearing blocks.
 
-Result: I designed a robust and reliable drone gimbal for attitude control testing. It is now used by multiple groups in a research lab.
+**Result:** I designed a robust and reliable drone gimbal for attitude control testing. It is now used by multiple groups in a research lab.
