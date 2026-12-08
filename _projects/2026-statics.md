@@ -4,7 +4,7 @@ title: Statics and Mechanics of Materials - Bridge Problem
 description: Design a suitabel truss with given conditions
 technologies:
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/statics/cover photo.png
+image: /assets/images/statics/cover-photo.png
 imagealt: image of truss design
 ---
 
