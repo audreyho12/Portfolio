@@ -46,11 +46,11 @@ In addition your design must be:
 
 ![Calculations page 1](/assets/images/statics/statics-calcs1.png)
 
+![Calculations method of joints](/assets/images/statics/method-of-joints.png)
+
 ![Calculations page 2](/assets/images/statics/statics-calcs2.png)
 
 ![Calculations page 3](/assets/images/statics/statics-calcs3.png)
-
-![Calculations method of joints](/assets/images/statics/method-of-joints.png)
 
 **Discussion**
 
