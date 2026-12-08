@@ -4,8 +4,8 @@ title: Statics and Mechanics of Materials - Bridge Problem
 description: Design a suitabel truss with given conditions
 technologies:
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/BVM.png
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+image: /assets/images/statics/cover photo.png
+imagealt: image of truss design
 ---
 
 **Given Information:**
@@ -42,3 +42,10 @@ In addition your design must be:
 • Constructed from straight members connected by idealized pin joints.
 • Symmetrical about the centerline of the bridge.
 ** For the truss deflection analysis, can use unit-load method (or virtual work method)
+
+
+![Calculations page 1](/assets/images/statics/statics-calcs1.png)
+
+![Calculations page 2](/assets/images/statics/statics-calcs2.png)
+
+![Calculations page 3](/assets/images/statics/statics-calcs3.png)
