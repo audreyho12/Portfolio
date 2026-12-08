@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Statics and Mechanics of Materials - Bridge Problem
-description: Design a suitabel truss with given conditions
+description: Design a suitable truss with given conditions
 technologies:
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/statics/cover-photo.png
@@ -49,3 +49,11 @@ In addition your design must be:
 ![Calculations page 2](/assets/images/statics/statics-calcs2.png)
 
 ![Calculations page 3](/assets/images/statics/statics-calcs3.png)
+
+**Discussion**
+A symmetric, 4-panel Pratt truss ($12.0\text{ m}$ span, $2.0\text{ m}$ height) was selected to provide a rigid, statically determinate structure ($m + r = 2j = 16$) that efficiently transfers the $30\text{ kN}$ pedestrian load across the gorge. By orienting the interior diagonals downward toward the center, the Pratt configuration places the longer diagonal members ($FC, CH$) in tension while restricting compression to the shorter top chord and end posts. 
+
+Iteration 1 (W530 × 66, ASTM-A992 Grade 50 Steel):
+The initial design used the lightest wide-flange I-beam from the reference table ($A = 8.39 \times 10^{-3}\text{ m}^2$, $66.0\text{ kg/m}$). While it easily satisfied the strength and stiffness criteria—achieving a minimum yield factor of safety of $\eta = 89.5$ and a midspan deflection of $\delta = 0.45\text{ mm}$—the structure was heavily over-designed. Its self-weight ($24.88\text{ kN}$ per truss) exceeded the $15\text{ kN}$ pedestrian live load, resulting in an excessive total structural mass of $5,072\text{ kg}$ for both trusses, and a very high factor of safety.
+
+Iteration 2 (L64 × 51 × 6.4 Angle, ASTM-A36 Steel): Switching from a bending-optimized I-beam to a compact unequal-leg angle ($A = 6.84 \times 10^{-4}\text{ m}^2$, $5.40\text{ kg/m}$) dramatically improved structural efficiency. This change reduced the total truss mass by 91.8%—from $5,072\text{ kg}$ down to $415\text{ kg}$—and lowered the self-weight per truss to just $2.04\text{ kN}$. Under combined live and dead loads, the maximum axial stress occurred in the top chord ($FG, GH$) at $18.97\text{ MPa}$, yielding a governing factor of safety of $\eta = 13.1$ (well above the $2.0$ minimum). Using the unit-load method, the midspan vertical deflection increased to $2.23\text{ mm}$, remaining more than an order of magnitude below the $25\text{ mm}$ allowable limit.   
