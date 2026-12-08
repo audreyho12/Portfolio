@@ -50,7 +50,7 @@ In addition your design must be:
 
 ![Calculations page 3](/assets/images/statics/statics-calcs3.png)
 
-![Calculations method of joitns](/assets/images/method-of-joints.png)
+![Calculations method of joints](/assets/images/statics/method-of-joints.png)
 
 **Discussion**
 
