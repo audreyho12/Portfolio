@@ -44,13 +44,14 @@ In addition your design must be:
 ** For the truss deflection analysis, can use unit-load method (or virtual work method)
 
 
-![Calculations page 1](/assets/images/statics/statics-calcs1.png)
+![Calculations page 1]({{ "/assets/images/statics/statics-calcs1.png" | relative_url }})
 
-![Calculations method of joints](/assets/images/statics/method-of-joints.png)
+![Calculations method of joints]({{ "/assets/images/statics/method-of-joints.png" | relative_url }})
 
-![Calculations page 2](/assets/images/statics/statics-calcs2.png)
+![Calculations page 2]({{ "/assets/images/statics/statics-calcs2.png" | relative_url }})
 
-![Calculations page 3](/assets/images/statics/statics-calcs3.png)
+![Calculations page 3]({{ "/assets/images/statics/statics-calcs3.png" | relative_url }})
+
 
 **Discussion**
 
